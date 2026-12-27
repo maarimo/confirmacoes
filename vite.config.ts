@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
+  base: "/confirmacoes/",
   plugins: [
     react(),
     VitePWA({
@@ -16,11 +17,11 @@ export default defineConfig({
         background_color: "#ffffff",
         display: "standalone",
         orientation: "portrait",
-        start_url: "/",
-
+        start_url: "/confirmacoes/",
+        scope: "/confirmacoes/",
         icons: [
           {
-            src: "/pwa-icon.svg",
+            src: "/confirmacoes/pwa-icon.svg",
             sizes: "any",
             type: "image/svg+xml",
             purpose: "any",
