@@ -1,0 +1,50 @@
+.mensagens {
+  padding: 20px;
+}
+
+.mensagens select {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.lista-mensagens {
+  display: grid;
+  gap: 14px;
+}
+
+.mensagem-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.mensagem-card p {
+  margin: 6px 0;
+}
+
+.mensagem-card small {
+  color: #777;
+}
+
+.texto-mensagem {
+  background: #f5f7fa;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.botao-whatsapp {
+  display: block;
+  text-align: center;
+  background: #16834a;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 12px;
+}
